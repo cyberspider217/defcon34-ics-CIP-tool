@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pdf SYSTEM "https://resources.jetbrains.com/writerside/1.0/pdf.dtd">
+<pdf landscape="false">
+    <cover-page>
+        <title>ICS Village CIP CTF</title>
+        <subtitle>DC34 Documentation</subtitle>
+        <description>Educational guide to Common Industrial Protocol (CIP), EtherNet/IP paths, common objects, and the ICS Village CIP Tool. Does not include CTF flags or challenge solutions.</description>
+        <copyright>ICS Village © 2026</copyright>
+    </cover-page>
+    <header>ICS Village · CIP CTF (DC34)</header>
+    <footer>ICS Village CTF — educational use only · no flags or solutions</footer>
+    <toc-title>Contents</toc-title>
+</pdf>

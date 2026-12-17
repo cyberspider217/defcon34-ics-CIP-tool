@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE instance-profile
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/product-profile.dtd">
+
+<instance-profile id="hi"
+                 name="CIP CTF (DC34)"
+                 start-page="CIP-CTF.md">
+
+    <toc-element topic="CIP-CTF.md"/>
+    <toc-element topic="Tools.md"/>
+    <toc-element topic="CipPaths.md"/>
+    <toc-element topic="IdentityObject.md"/>
+    <toc-element topic="CommonObjects.md"/>
+    <toc-element topic="ServicesCheatSheet.md"/>
+</instance-profile>
